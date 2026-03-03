@@ -1,0 +1,159 @@
+{
+  "projectType": "general",
+  "projectName": "Dolphin Emulator",
+  "projectDescription": "A high-performance GameCube and Wii emulator for Windows, Linux, macOS, and Android with advanced features and extensive customization options.",
+  "theme": "aspen",
+  "primaryColor": "#5E92E8",
+  "lightColor": "#7DA9F0",
+  "darkColor": "#4A7AC7",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart",
+              "system-requirements"
+            ]
+          },
+          {
+            "group": "User Guide",
+            "pages": [
+              "user-guide/configuration",
+              "user-guide/controllers",
+              "user-guide/graphics-settings",
+              "user-guide/audio-settings",
+              "user-guide/game-management",
+              "user-guide/save-states",
+              "user-guide/netplay"
+            ]
+          },
+          {
+            "group": "Advanced Features",
+            "pages": [
+              "advanced/graphics-mods",
+              "advanced/dynamic-input-textures",
+              "advanced/custom-pipelines",
+              "advanced/resource-packs",
+              "advanced/cheats-and-action-replay",
+              "advanced/tas-tools",
+              "advanced/retroachievements"
+            ]
+          },
+          {
+            "group": "Platform Guides",
+            "pages": [
+              "platforms/windows",
+              "platforms/linux",
+              "platforms/macos",
+              "platforms/android"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Building",
+            "pages": [
+              "building/overview",
+              "building/windows",
+              "building/linux",
+              "building/macos",
+              "building/android"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/overview",
+              "architecture/core-emulation",
+              "architecture/cpu-emulation",
+              "architecture/video-backends",
+              "architecture/audio-system",
+              "architecture/ios-emulation",
+              "architecture/disc-io"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "contributing/guidelines",
+              "contributing/code-style",
+              "contributing/testing",
+              "contributing/debugging"
+            ]
+          },
+          {
+            "group": "Technical Specs",
+            "pages": [
+              "specs/wia-rvz-format",
+              "specs/game-mod-descriptor",
+              "specs/dsp-emulation",
+              "specs/wiimote-protocol"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "CLI Reference",
+        "groups": [
+          {
+            "group": "Dolphin CLI",
+            "pages": [
+              "cli/dolphin-options",
+              "cli/batch-mode",
+              "cli/configuration"
+            ]
+          },
+          {
+            "group": "DolphinTool",
+            "pages": [
+              "cli/dolphin-tool/overview",
+              "cli/dolphin-tool/convert",
+              "cli/dolphin-tool/verify",
+              "cli/dolphin-tool/header",
+              "cli/dolphin-tool/extract"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "GameCube and Wii game emulation",
+    "Multi-platform support (Windows, Linux, macOS, Android)",
+    "Multiple video backends (Vulkan, Direct3D, OpenGL, Metal)",
+    "NetPlay for online multiplayer",
+    "Save state support",
+    "Graphics enhancements and HD rendering",
+    "Custom texture and shader support",
+    "TAS (Tool-Assisted Speedrun) tools",
+    "RetroAchievements integration",
+    "Controller emulation and mapping",
+    "GameCube/Wii peripheral emulation",
+    "Debugger and development tools"
+  ],
+  "publicApiSurface": [
+    "dolphin-emu (main GUI application)",
+    "dolphin-emu-nogui (headless emulator)",
+    "dolphin-tool convert (disc image conversion)",
+    "dolphin-tool verify (disc image verification)",
+    "dolphin-tool header (disc image header inspection)",
+    "dolphin-tool extract (disc image extraction)",
+    "Command-line options (--exec, --movie, --batch, --debugger, --config)",
+    "Configuration system (INI files)",
+    "Graphics mod system",
+    "Dynamic input textures",
+    "Custom pipeline system",
+    "Resource pack format",
+    "Game settings INI format",
+    "WIA/RVZ disc image format",
+    "Save state format"
+  ]
+}
