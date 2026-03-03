@@ -1,122 +1,140 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "Dolphin Emulator",
+  "theme": "aspen",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#5E92E8",
+    "light": "#7DA9F0",
+    "dark": "#4A7AC7"
   },
-  "favicon": "/favicon.svg",
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/dolphin-emu/dolphin"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/dolphin-emu/dolphin"
+    }
+  },
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Documentation",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Getting Started",
             "pages": [
-              "index",
+              "introduction",
+              "installation",
               "quickstart",
-              "development"
+              "system-requirements"
             ]
           },
           {
-            "group": "Customization",
+            "group": "User Guide",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
+              "user-guide/configuration",
+              "user-guide/controllers",
+              "user-guide/graphics-settings",
+              "user-guide/audio-settings",
+              "user-guide/game-management",
+              "user-guide/save-states",
+              "user-guide/netplay"
             ]
           },
           {
-            "group": "Writing content",
+            "group": "Advanced Features",
             "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
+              "advanced/graphics-mods",
+              "advanced/dynamic-input-textures",
+              "advanced/custom-pipelines",
+              "advanced/resource-packs",
+              "advanced/cheats-and-action-replay",
+              "advanced/tas-tools",
+              "advanced/retroachievements"
             ]
           },
           {
-            "group": "AI tools",
+            "group": "Platform Guides",
             "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
+              "platforms/windows",
+              "platforms/linux",
+              "platforms/macos",
+              "platforms/android"
             ]
           }
         ]
       },
       {
-        "tab": "API reference",
+        "tab": "Development",
         "groups": [
           {
-            "group": "API documentation",
+            "group": "Building",
             "pages": [
-              "api-reference/introduction"
+              "building/overview",
+              "building/windows",
+              "building/linux",
+              "building/macos",
+              "building/android"
             ]
           },
           {
-            "group": "Endpoint examples",
+            "group": "Architecture",
             "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "architecture/overview",
+              "architecture/core-emulation",
+              "architecture/cpu-emulation",
+              "architecture/video-backends",
+              "architecture/audio-system",
+              "architecture/ios-emulation",
+              "architecture/disc-io"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "contributing/guidelines",
+              "contributing/code-style",
+              "contributing/testing",
+              "contributing/debugging"
+            ]
+          },
+          {
+            "group": "Technical Specs",
+            "pages": [
+              "specs/wia-rvz-format",
+              "specs/game-mod-descriptor",
+              "specs/dsp-emulation",
+              "specs/wiimote-protocol"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "CLI Reference",
+        "groups": [
+          {
+            "group": "Dolphin CLI",
+            "pages": [
+              "cli/dolphin-options",
+              "cli/batch-mode",
+              "cli/configuration"
+            ]
+          },
+          {
+            "group": "DolphinTool",
+            "pages": [
+              "cli/dolphin-tool/overview",
+              "cli/dolphin-tool/convert",
+              "cli/dolphin-tool/verify",
+              "cli/dolphin-tool/header",
+              "cli/dolphin-tool/extract"
             ]
           }
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
-    }
-  },
-  "contextual": {
-    "options": [
-     "copy",
-     "view",
-     "chatgpt",
-     "claude",
-     "perplexity",
-     "mcp",
-     "cursor",
-     "vscode"
-   ]
-  },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
+    ]
   }
 }
